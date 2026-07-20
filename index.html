@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anil & Swetha Wedding Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@600&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MUSIC - THUDAKAM MANGALYAM BGM -->
+<audio id="bgMusic" loop>
+<source src="bgm.mp3" type="audio/mp3">
+</audio>
+
+<!-- MUSIC BUTTON -->
+<button class="music-btn" id="musicBtn" onclick="toggleMusic()">🎵</button>
+
+<!-- ANIMATIONS CONTAINER -->
+<div id="animations-container"></div>
+
+<!-- 1. ENVELOPE -->
+<div class="envelope" id="envelope" onclick="openInvite()">
+<h3>Tap to Reveal</h3>
+<div class="seal">
+<span class="a">A</span>
+<span class="heart">❤️</span>
+<span class="s">S</span>
+</div>
+<p>We invite you to celebrate the wedding of<br><b>Anil & Swetha</b></p>
+</div>
+
+<!-- 2. MAIN INVITE -->
+<div class="section" id="main">
+  <div class="card">
+    <div class="card-top-blessings">
+      <span>Srirasthu</span>
+      <span class="middle">Subhamasthu</span>
+      <span>Avighnamasthu</span>
+    </div>
+
+    <div class="shloka-container">
+      <img src="vinayaka.png" alt="Vinayaka" class="god-img">
+      <div class="shloka">వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ<br>నిర్విఘ్నం కురు మే దేవ సర్వకార్యేషు సర్వదా</div>
+      <img src="sitarama.png" alt="Sita Rama" class="god-img big">
+    </div>
+
+    <p style="margin:20px 0;">With the blessings of the Almighty & our respected elders,<br>we joyfully request your gracious presence on the wedding celebration of</p>
+    <h1>Anil Kumar</h1>
+    <p>Son of Smt. & Sri Pedada Somayya, Rama Ratnam</p>
+    <h2 style="font-family:'Allura', cursive; font-size:2.5rem; color:#B45309;">&</h2>
+    <h1>Swetha</h1>
+    <p>Daughter of Smt. & Sri Gurugubelli Venkata Appalanaidu, Ramanamma</p>
+    <hr style="margin:30px 0; border-color:#E7CFC1;">
+    <h2>27th August 2026</h2>
+    <p>Thursday, Early hours of Friday</p>
+    <p><b>Sumuhurtham:</b> 3:22 AM</p>
+    <div id="countdown"></div>
+  </div>
+</div>
+
+<!-- 3. EVENTS - CLEAN -->
+<div class="section" id="events">
+<p class="events-date">27TH AUGUST, 2026</p>
+<h2 class="events-title">Events</h2>
+
+<div class="event-showcase">
+<div class="event-card-new">
+<div class="event-image-wrapper">
+<img src="reception.jpg" alt="Reception">
+</div>
+<div class="venue-info">
+<p>Venue: Sri Lakshmi Ganapathi Kalyana Mandapam, Vizianagaram</p>
+<button class="view-map-btn" onclick="window.open('https://maps.app.goo.gl/4u3fLwpxxr6e5cyd9')">VIEW ON MAPS</button>
+</div>
+</div>
+
+<div class="event-card-new">
+<div class="event-image-wrapper">
+<img src="wedding.jpg" alt="Wedding">
+</div>
+<div class="venue-info">
+<p>Venue: Sri Lakshmi Ganapathi Kalyana Mandapam, Vizianagaram</p>
+<button class="view-map-btn" onclick="window.open('https://maps.app.goo.gl/4u3fLwpxxr6e5cyd9')">VIEW ON MAPS</button>
+</div>
+</div>
+</div>
+
+<div class="venue-box">
+<h3>Venue Location</h3>
+<p>Sri Lakshmi Ganapathi Kalyana Mandapam<br>Near Collector Office, Gantyada Road, Vizianagaram</p>
+<button class="view-map-btn" onclick="window.open('https://maps.app.goo.gl/4u3fLwpxxr6e5cyd9')">OPEN IN GOOGLE MAPS</button>
+<div class="contact-box">
+<h4>For any queries, Please contact</h4>
+<p>📞 <a href="tel:9500155100">95001 55100</a></p>
+<p>📞 <a href="tel:8978226803">89782 26803</a></p>
+</div>
+</div>
+
+<div class="footer">
+<p class="credit">Made with ❤️ by <span>Vamsi Krishna Paidi</span> | <a href="https://www.instagram.com/vamsikrishna_paidi?igsh=MTg2OXpiemdja204Mg==" target="_blank">@vamsikrishna_paidi</a></p>
+<p>© 2026 Anil & Swetha Wedding</p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

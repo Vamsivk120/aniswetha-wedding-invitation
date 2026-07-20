@@ -1,0 +1,72 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Playfair Display', serif; background:#FDF6EC; color:#4A2C2A; overflow-x:hidden; }
+
+/* PETALS + FLOWERS */
+.petal { position:fixed; top:-10px; width:14px; height:14px; background:#FF8FA3; border-radius:50% 0; animation:fall 10s linear infinite; z-index:9999; pointer-events:none; opacity: 0.7; }
+@keyframes fall { 0% { transform:translateY(0) rotate(0deg); opacity:0.7; } 100% { transform:translateY(100vh) rotate(720deg); opacity:0; } }
+.flower { position:fixed; top:-10px; font-size:20px; z-index:9999; pointer-events:none; animation:flowerFall 12s linear infinite; }
+@keyframes flowerFall { 0% { transform:translateY(0) rotate(0deg); opacity:1; } 100% { transform:translateY(100vh) rotate(360deg); opacity:0; } }
+
+/* ENVELOPE */
+.envelope { height:100vh; width:100%; background:#FFFFF0; background-image:radial-gradient(#E7CFC1 1px, transparent 1px); background-size:40px 40px; display:flex; flex-direction:column; justify-content:center; align-items:center; position:fixed; top:0; left:0; z-index:999; cursor:pointer; text-align:center; border-top:8px solid #B45309; border-bottom:8px solid #B45309; transition: all 1.2s cubic-bezier(0.77, 0, 0.175, 1); }
+.envelope.hide { transform: translateY(-120%) scale(1.2); opacity: 0; }
+.seal { width:150px; height:150px; background:#E65C00; border-radius:50%; display:flex; flex-direction:column; justify-content:center; align-items:center; font-family:'Allura', cursive; font-size:3.5rem; color:#FFFFFF; box-shadow:0 8px 25px rgba(0,0,0,0.25); margin:20px 0; border:4px solid #FFD700; position:relative; animation: pulse 2s infinite; }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+.seal .a { position:absolute; top:15px; font-size:3rem; }
+.seal .s { position:absolute; bottom:15px; font-size:3rem; }
+.seal .heart { font-size:2.5rem; color:#FF1493; }
+.envelope h3 { color:#B45309; font-family:'Dancing Script', cursive; font-size:2.3rem; margin-bottom:10px; }
+.envelope p { color:#4A2C2A; font-size:1.1rem; line-height:1.6; padding:0 20px; }
+
+/* MAIN CONTENT */
+.section { min-height:100vh; padding:50px 20px; text-align:center; display:none; opacity:0; transform: translateY(30px); transition: all 1s ease 0.6s; background:#FDF6EC; position:relative; z-index:2; }
+.section.active { display:block; opacity:1; transform: translateY(0); }
+h1 { font-family:'Allura', cursive; font-size:3.8rem; color:#B45309; margin:10px 0; }
+.shloka { font-size:1.2rem; color:#7C2D12; margin:15px 0; line-height:1.8; font-weight:600; text-align:center; }
+.card { background:white; color:#4A2C2A; border:2px solid #E7CFC1; border-radius:20px; padding:30px 25px 40px; max-width:650px; margin:0 auto 40px; box-shadow:0 10px 30px rgba(0,0,0,0.1); position:relative; }
+
+/* TOP BLESSINGS INSIDE CARD */
+.card-top-blessings { display:flex; justify-content:space-between; align-items:center; margin-bottom:25px; font-family:'Dancing Script', cursive; color:#B45309; font-size:1.5rem; font-weight:600; }
+.card-top-blessings .middle { flex:1; text-align:center; }
+
+/* GOD PHOTOS BESIDE SHLOKA */
+.shloka-container { display:flex; align-items:center; justify-content:center; gap:20px; margin:20px 0; }
+.god-img { width:70px; height:70px; object-fit:contain; border-radius:50%; border:3px solid #D4AF37; background:white; padding:5px; flex-shrink:0; }
+.god-img.big { width:85px; height:85px; }
+
+#countdown { font-size:1.5rem; color:#B45309; font-weight:700; margin:20px 0; }
+
+/* EVENTS */
+.events-title { font-family:'Cormorant Garamond', serif; font-size:2.5rem; color:#B45309; letter-spacing: 4px; margin-bottom:10px; }
+.events-date { font-size:1rem; color:#7C2D12; letter-spacing: 3px; margin-bottom:30px; }
+.event-showcase { max-width:650px; margin:0 auto 40px; }
+.event-card-new { background:#fff; border-radius:25px; overflow:hidden; box-shadow:0 15px 40px rgba(180,83,9,0.15); margin-bottom:30px; }
+.event-image-wrapper { position:relative; width:100%; background:#000; }
+.event-image-wrapper img { width:100%; height:auto; object-fit:contain; display:block; }
+.venue-info { background:white; padding:20px; text-align:center; }
+.venue-info p { font-family:'Cormorant Garamond', serif; font-style:italic; font-size:1.1rem; color:#5a3e2b; margin-bottom:15px; }
+.view-map-btn { background:#C25E3C; color:white; border:none; padding:14px 40px; border-radius:50px; font-size:0.95rem; font-weight:600; letter-spacing:1px; cursor:pointer; transition:0.3s; }
+.view-map-btn:hover { background:#A04E32; transform:scale(1.05); }
+
+/* CONTACT BOX */
+.venue-box { max-width:600px; margin:30px auto; background:white; padding:25px; border-radius:20px; }
+.venue-box h3 { color:#B45309; margin-bottom:10px; }
+.contact-box { margin:20px auto 0; background:#FFF8F0; padding:20px; border-radius:15px; border:2px dashed #B45309; }
+.contact-box h4 { color:#B45309; font-family:'Cormorant Garamond', serif; font-size:1.3rem; margin-bottom:10px; }
+.contact-box p { font-size:1.1rem; color:#4A2C2A; margin:5px 0; }
+.contact-box a { color:#C25E3C; font-weight:700; text-decoration:none; }
+
+/* FOOTER */
+.footer { background:#7C2D12; color:#FFFFF0; text-align:center; padding:25px 20px; margin-top:50px; }
+.footer .credit span { color:#D4AF37; font-weight:700; }
+.footer .credit a { color:#D4AF37; text-decoration:none; }
+
+@keyframes burst {0% { transform: translate(-50%, -50%) scale(1); opacity: 1; } 100% { transform: translate(-50%, -50%) scale(30); opacity: 0; }}
+
+@media(max-width:600px){
+.card-top-blessings { font-size:1.1rem; }
+.shloka { font-size:1rem; }
+.shloka-container { gap:12px; }
+.god-img { width:55px; height:55px; }
+.god-img.big { width:65px; height:65px; }
+}
